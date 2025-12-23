@@ -1,0 +1,76 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.34.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: WAKKK WAKKK, WAKKK, LIC=UB4EI-T7R5H-79AG1-CSY7E-HSE4J-PYY6U
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.34.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.34.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.8.0
+Dialog DLL:      TCM.DLL V1.48.0.0
+ 
+<h2>Project:</h2>
+C:\Wakkk\GITHUB\AT32F403ACGT7-OSC\project\MDK_V5\AT32F403ACGT7_WorkBench.uvprojx
+Project File Date:  12/20/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'AT32F403ACGT7_WorkBench'
+compiling main.c...
+compiling serial.c...
+compiling st7796.c...
+compiling lcd.c...
+..\..\components\lcd\lcd.c(220): warning:  #167-D: argument of type "volatile uint8_t *" is incompatible with parameter of type "void *"
+  	memset(lcdBitBuffer, 0, sizeof(lcdBitBuffer));
+..\..\components\lcd\lcd.c: 1 warning, 0 errors
+compiling lcd_touch.c...
+compiling analog.c...
+compiling system.c...
+..\..\components\system.c(297): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  			snprintf(charBuffer, 12, " %.2fK", showFreq);
+..\..\components\system.c(300): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  			snprintf(charBuffer, 12, "%.2fK", showFreq);
+..\..\components\system.c(308): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  		snprintf(charBuffer, 12, "%.3fV", signalOutputVpp);
+..\..\components\system.c(319): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  		snprintf(charBuffer, 12, "%.3fV", signalOutputDc);
+..\..\components\system.c(561): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  			snprintf(charBuffer, 8, "%.2fV", voltageDisplayOffset);
+..\..\components\system.c(563): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  			snprintf(charBuffer, 8, " %.2fV", voltageDisplayOffset);
+..\..\components\system.c(633): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  			snprintf(charBuffer, 8, "%.2fV", triggerLevelVolt);
+..\..\components\system.c(635): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  			snprintf(charBuffer, 8, " %.2fV", triggerLevelVolt);
+..\..\components\system.c: 8 warnings, 0 errors
+linking...
+Program Size: Code=34746 RO-data=15566 RW-data=284 ZI-data=58084  
+FromELF: creating hex file...
+".\objects\AT32F403ACGT7_WorkBench.axf" - 0 Error(s), 9 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ArteryTek
+                
+                ArteryTek.AT32F403A_407_DFP.2.2.2
+                ArteryTek AT32F403A_407 Series Device Support,Drivers
+
+<h2>Collection of Component include folders:</h2>
+  C:\Users\31615\AppData\Local\Arm\Packs\ArteryTek\AT32F403A_407_DFP\2.2.2\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
